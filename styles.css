@@ -1,0 +1,116 @@
+h1{
+    font-family: monospace;
+    font-size: 25px;
+    color: #666666;
+}
+.span{
+    color: #5937a7c3;
+}
+h2{
+    font-family: monospace;
+    font-size: 18px;
+    color: #666666;
+    margin-top: -10px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px auto;
+    width: 1200px;
+}
+.nav ul{
+   display: flex;
+    text-align: end;
+    list-style: none;
+}
+.nav ul li{
+    display: inline-block;
+    margin-right: 80px;
+    font-family: monospace;
+    font-size: 15px;
+}
+.nav ul li a:hover{
+    background-color: #5937a7e4;
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 0 0 15px 15px;
+}
+.nav ul li a{
+    text-decoration: none;
+    color: #666666;
+}
+.hero{
+    background: linear-gradient(to right, #666666c5, #5937a7a4), url("img/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    background-attachment: fixed;
+    box-shadow: 15px 15px 50px #00000000;
+    width: 100%;
+    border-radius: 30px;
+    margin:40px auto;
+    width: 1200px;
+}
+.hero h2{
+    color: #ffffff;
+    font-size: 30px;
+    margin-left: 60px;
+    padding-top: 70px;
+}
+.hero p{
+    color: #ffffff;
+    font-size: 23px;
+    margin-left: 60px;
+    padding-top: 7px;
+    font-family: monospace;
+}
+.hero button{
+    background-color: #5937a75e;
+    color: #ffffff;
+    border: 1px solid #000000;
+    padding: 10px 20px;
+    margin-left: 60px;
+    margin-top: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: monospace;
+    border-radius: 18px;
+}
+.hero button:hover{
+    background-color: #5937a7dd;
+}
+.empresas{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    margin: 40px auto;
+    width: 1200px;
+}
+.about{
+    background-image: linear-gradient(to right, transparent 50%, #5937a7a4 110%), url("img/me.jfif");
+    background-color: #5937a7a4;
+    color: #ffffff;
+    padding: 240px 20px;
+    background-repeat: no-repeat;
+    background-position: right;
+    margin: 40px auto;
+    width: 1200px;
+    border-radius: 30px;
+}
+.about h3{
+    font-size: 25px;
+    margin-left: 40px;
+    font-family: monospace;
+}
+.about p{
+    font-size: 18px;
+    margin-left: 40px;
+    margin-top: 20px;
+    font-family: monospace;
+    text-align: left;
+}
+
+.main h2{
+    text-align: center;
+}
